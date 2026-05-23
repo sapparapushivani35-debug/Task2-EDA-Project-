@@ -1,0 +1,21 @@
+Employee_ID,Employee_Name,Department,Age,Salary,Experience_Years,Joining_Date,City,Performance_Rating,Work_Mode,Yearly_Salary
+EMP001,Rahul ,IT,25,45000,2,2022-01-12,Hyderabad,4,Hybrid,540000
+EMP002,Rithu Verma,HR,29,40000,4,2021-03-18,Bangalore,5,Work From Home,480000
+EMP003,Arjun Reddy,Finance,31,55000,6,2019-07-05,Chennai,3,Office,660000
+EMP004,Sneha Iyer,Marketing,27,42000,3,2020-09-22,Mumbai,4,Hybrid,504000
+EMP005,Kiran Patel,IT,35,70000,10,2015-11-14,Pune,5,Office,840000
+EMP006,Meera Nair,Sales,26,38000,2,2022-04-08,Delhi,3,Work From Home,456000
+EMP007,Aditya Jain,Finance,33,60000,7,2018-06-19,Hyderabad,4,Office,720000
+EMP008,Neha Kapoor,HR,30,48000,5,2020-02-11,Bangalore,5,Hybrid,576000
+EMP009,Vihari Malhotra,IT,28,52000,4,2021-08-03,Chennai,4,Office,624000
+EMP010,Ananya Gupta,Marketing,24,35000,1,2022-12-28,Mumbai,3,Work From Home,420000
+EMP011,Rishika Yadav,Sales,32,58000,8,2017-05-17,Pune,5,Office,696000
+EMP012,Manav Gupta,IT,29,50000,5,2019-10-09,Delhi,4,Hybrid,600000
+EMP013,Pooja Joshi,Finance,27,47000,3,2021-01-21,Hyderabad,4,Office,564000
+EMP014,Tanya Shah,HR,34,62000,9,2016-03-15,Bangalore,5,Hybrid,744000
+EMP015,Siddharth Roy,Marketing,26,39000,2,2022-07-07,Chennai,3,Work From Home,468000
+EMP016,Aditi Desai,Sales,31,54000,6,2018-11-10,Mumbai,4,Office,648000
+EMP017,Kabir Singh,IT,36,75000,11,2014-02-01,Pune,5,Office,900000
+EMP018,Simran Kaur,Finance,28,51000,4,2020-06-23,Delhi,4,Hybrid,612000
+EMP019,Ishan Bansal,Marketing,25,36000,1,2023-09-05,Hyderabad,3,Work From Home,432000
+EMP020,Diya Verma,HR,30,49000,5,2019-04-30,Bangalore,4,Office,588000
